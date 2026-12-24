@@ -2,7 +2,7 @@
 
 Coursework and project for a graduate Deep Generative Models (DGM) course. The repository contains theoretical homeworks (PDFs and LaTeX), practical implementations (Jupyter notebooks), lecture slides, and a final project. This course was instructed by [Dr. Sajjad Amini](https://scholar.google.com/citations?user=24GngZYAAAAJ&hl=en).
 
-Course pages:   
+Course page:   
 https://dgm-sut-amini.github.io/
 <!-- https://generative-ai-sut.github.io/  -->
 
