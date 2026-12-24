@@ -12,7 +12,8 @@ Coursework and project for a graduate Deep Generative Models (DGM) course. The r
 
 Course pages:   
 https://dgm-sut-amini.github.io/
-https://generative-ai-sut.github.io/ 
+<!-- https://generative-ai-sut.github.io/  -->
+
 
 ### Theoretical Homeworks
 
